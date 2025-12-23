@@ -4,7 +4,6 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import ru.luchkinds.app.cli.CommandLineOptions;
 import ru.luchkinds.app.service.statistic.ShortStatisticPrinter;
-import ru.luchkinds.app.service.statistic.StatisticPrinter;
 import ru.luchkinds.app.service.statistic.StatisticRegistry;
 
 import java.io.ByteArrayOutputStream;
